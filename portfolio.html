@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Rich Neil Zuniga</title>
+  <meta name="description" content="Projects and work by Rich Neil Zuniga — AI, full-stack, and Python." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <nav class="nav__inner" aria-label="Primary">
+      <a class="brand" href="index.html">Rich Neil <span>Zuniga</span></a>
+      <button class="nav__toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Things I've built</h1>
+        <p class="lead">A mix of AI, full-stack, and Python projects — most from my time at the
+          University of Bedfordshire. Each one taught me something I still use.</p>
+      </div>
+
+      <!-- FEATURED -->
+      <article class="card reveal" style="margin-bottom:var(--gap);">
+        <span class="card__meta">Featured · Sep–Dec 2025 · University of Bedfordshire</span>
+        <h3>WeatherSense</h3>
+        <p class="card__excerpt">
+          An AI-powered web app that turns raw weather data into business decisions. Instead of just
+          forecasting, it predicts weather-related risk and gives clear recommendations for sectors
+          like logistics, agriculture, and retail. I used machine learning on real-time and historical
+          data, with explainable AI (SHAP) to show <em>why</em> each prediction was made — built
+          end-to-end and focused on transparency and real-world use.
+        </p>
+        <div class="tags">
+          <span class="tag">AI / ML</span><span class="tag">Explainable AI</span>
+          <span class="tag">React</span><span class="tag">Flask</span>
+          <span class="tag">Python</span><span class="tag">SQL</span>
+        </div>
+      </article>
+
+      <!-- THE REST -->
+      <div class="grid grid--2">
+        <article class="card reveal">
+          <span class="card__meta">University of Bedfordshire</span>
+          <h3>PenCraft</h3>
+          <p class="card__excerpt">A full-stack web app for content creation, built on a clean
+            client–API architecture — frontend and backend working together for a dynamic experience.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Full-Stack</span><span class="tag">API</span></div>
+          <div class="btn-row" style="margin-top:auto;padding-top:1rem;">
+            <a class="btn btn--ghost" href="https://github.com/kokoku12/pencraft" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="1">
+          <span class="card__meta">University of Bedfordshire</span>
+          <h3>Student Management System</h3>
+          <p class="card__excerpt">A desktop app with a Tkinter GUI to add, view, update, and manage
+            student records — practical CRUD logic wrapped in a friendly interface.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">GUI</span></div>
+          <div class="btn-row" style="margin-top:auto;padding-top:1rem;">
+            <a class="btn btn--ghost" href="https://github.com/kokoku12/GUI-Tkinter-Student-Management-System" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="2">
+          <span class="card__meta">University of Bedfordshire</span>
+          <h3>Taxi Booking System</h3>
+          <p class="card__excerpt">A Python booking system with customer, driver, and admin panels —
+            built to simulate real booking workflows and role-based access.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">OOP</span><span class="tag">Systems</span></div>
+          <div class="btn-row" style="margin-top:auto;padding-top:1rem;">
+            <a class="btn btn--ghost" href="https://github.com/kokoku12/taxi_booking_system" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="3">
+          <span class="card__meta">University of Bedfordshire</span>
+          <h3>Weather-Analysis</h3>
+          <p class="card__excerpt">A Python + Tkinter app for exploring weather data: upload CSV/Excel sets,
+            validate them, and generate visualizations of temperature, precipitation, and wind trends.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Matplotlib</span><span class="tag">Data Viz</span></div>
+          <div class="btn-row" style="margin-top:auto;padding-top:1rem;">
+            <a class="btn btn--ghost" href="https://github.com/kokoku12/Weather-Analysis" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__meta">University of Bedfordshire</span>
+          <h3>Unit Converter</h3>
+          <p class="card__excerpt">A clean Python utility for converting across units — length, weight,
+            temperature and more — with a simple, accurate interface.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Tools</span></div>
+          <div class="btn-row" style="margin-top:auto;padding-top:1rem;">
+            <a class="btn btn--ghost" href="https://github.com/kokoku12/Unit-Converter" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <small>© <span id="year">2026</span> Rich Neil Zuniga · between logic and wonder</small>
+      <small><a href="about.html">About</a> · <a href="blog.html">Blog</a> · <a href="mailto:richneilzuniga@gmail.com">Contact</a></small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

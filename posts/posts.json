@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "welcome",
+    "title": "Welcome to my corner of the internet",
+    "date": "2026-06-24",
+    "excerpt": "A little about why I built this place, and what you can expect to find here.",
+    "tags": ["personal", "meta"]
+  },
+  {
+    "slug": "why-i-write",
+    "title": "Why I write",
+    "date": "2026-06-20",
+    "excerpt": "Some honest thoughts on keeping a writing habit, and writing for yourself first.",
+    "tags": ["writing", "reflection"]
+  }
+]
